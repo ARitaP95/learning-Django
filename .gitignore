@@ -1,0 +1,19 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Packages
+*.egg-info/
+dist/
+build/
+
+# IDE / Editor files
+*.idea/
+*.vscode/
+*.swp
